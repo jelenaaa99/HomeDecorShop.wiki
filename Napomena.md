@@ -1,4 +1,4 @@
-### Korisnici se loguju preko email-a i password-a. Lozinka za svakog korisnika je ime_korisnika(malim slovima)123.
+### Korisnici se loguju preko email-a i password-a.
 Lozinka za svakog korisnika je ime_korisnika(malim slovima)123.
 
 # Migracije i seeder-i
